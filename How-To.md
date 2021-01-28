@@ -1,1 +1,0 @@
-Instructions on how to use the shortcodes and other custom elements in the admin panel.
